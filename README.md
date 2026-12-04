@@ -2,7 +2,7 @@
 
 > A payments platform lets five AI agents use its API. One has its token stolen, one gets tricked by a poisoned invoice, one gets stuck in a loop, and one goes looking for doors it was never given. **Agent Gatekeeper shows how a platform knows every agent, limits what each one can do, and spots and stops the rogue ones, without blocking a good agent on a busy day.**
 
-**Live demo:** `https://productsardarji.github.io/agent-gatekeeper/` (turn on GitHub Pages: Settings → Pages → branch `main`, folder `/ (root)`). Or run it locally (section 25).
+**Live demo:** `https://productsardarji.github.io/agent-gatekeeper/` Or run it locally (section 25).
 
 **Built around real people:** Sana (security analyst), Omar (platform owner) and Lena (a partner's developer). Each one's actions show up for the others. Ledgerly, BookSync, the people and all data are invented.
 
