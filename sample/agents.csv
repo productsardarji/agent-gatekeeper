@@ -1,0 +1,6 @@
+agent_id,name,owner,kind,home_network,max_calls,max_records
+agt_billing,Billing assistant,Billing team,internal,corp-vpc,120,500
+agt_payout,Payout agent,Treasury team,internal,corp-vpc,40,100
+agt_support,Support copilot,Support team,internal,corp-vpc,80,200
+agt_booksync,BookSync connector,BookSync (partner),partner,booksync-cloud,60,2000
+agt_reports,Report bot,Finance ops,internal,corp-vpc,20,100

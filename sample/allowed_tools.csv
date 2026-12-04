@@ -1,0 +1,11 @@
+agent_id,tool,uses_30d
+agt_billing,read_invoice,41200
+agt_billing,send_reminder,13900
+agt_payout,read_balance,8300
+agt_payout,create_payout,2700
+agt_support,read_customer,17400
+agt_support,read_invoice,15800
+agt_support,export_customers,0
+agt_booksync,read_invoice,43100
+agt_booksync,read_customer,9800
+agt_reports,read_reports,5600
